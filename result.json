@@ -1,0 +1,15 @@
+{
+ "repo": "dahahe1/people-playground",
+ "home": "38f888be07282400aa4bb5e272168e18f7dd4853",
+ "entry": "https://cdn.jsdelivr.net/gh/dahahe1/people-playground@38f888be07282400aa4bb5e272168e18f7dd4853/index.html",
+ "shards": {
+  "s00": "38f888be07282400aa4bb5e272168e18f7dd4853",
+  "s01": "f012fbd9411c5db4890d9f2f5d8feb523b870cb1",
+  "s02": "5f562135d419cdb658d85079c6391bada26fb39c",
+  "s03": "97851cfc8a3cde4fde1ff13e01900fe71376ada3",
+  "s04": "ec0a000baa5c585f3e5ae06cb82664aedc40fabe",
+  "s05": "46d049c34168e32bf3632292365050b511f5ffc0"
+ },
+ "bytes": 176414764,
+ "plan": "94fc4ad89358c3e70879080cdb815c88b7818fddaefc9a53d07a93f5eb551f41"
+}
