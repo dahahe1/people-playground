@@ -1,0 +1,13 @@
+{
+  "repo": "dahahe1/people-playground",
+  "tagPrefix": "s",
+  "sources": [ { "github": "bubbls/ugss", "ref": "main", "dir": "people-playground" } ],
+  "add": { "merge.js": "merge.js" },
+  "patch": {
+    "index.html": [
+      ["https://cdn.jsdelivr.net/gh/bubbls/UGS-Assets@main/merge.js", "merge.js"]
+    ]
+  },
+  "pages": ["index.html"],
+  "home": ["^Build/[^/]+[.](js|json)$", "^TemplateData/", "^manifest[.]webmanifest$", "^merge[.]js$"]
+}
